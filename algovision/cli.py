@@ -308,6 +308,14 @@ def build_parser() -> argparse.ArgumentParser:
     jo.add_argument("--workers", type=int, default=4)
     jo.add_argument("--date", default=None, help="log date (default today)")
 
+    it = sub.add_parser("intraday", help="collect intraday bars (Yahoo, raw, regular session) into per-day parquet files; minute history accumulates run by run")
+    it.add_argument("--out", default=None, help="data root (default ~/.algovision/intraday); one folder per interval, one parquet per trading day")
+    it.add_argument("--universe", "-u", default="all", choices=UNIVERSES)
+    it.add_argument("--interval", action="append", default=None, help="1m, 2m, 5m, 15m, 30m, 1h (repeatable; default 1m)")
+    it.add_argument("--period", default=None, help="how far back each call reaches (default: the most Yahoo allows for the interval, 7d for 1m)")
+    it.add_argument("--backfill", action="store_true", help="also pull 5m for 60 days and 1h for 730 days")
+    it.add_argument("--workers", type=int, default=4)
+
     gr = sub.add_parser("growth", help="long-horizon growth screen: growth + quality + momentum + valuation ranks with explanations")
     gr.add_argument("--universe", "-u", default="all", choices=UNIVERSES)
     gr.add_argument("--top", type=int, default=20)
@@ -636,6 +644,15 @@ def main(argv: Optional[List[str]] = None) -> int:
         p = run_journal(Path(args.out), args.universe, args.period, Path(args.cache_dir) if args.cache_dir else None,
                         args.max_age, args.workers, args.date)
         print(p.read_text())
+        return 0
+    if args.cmd == "intraday":
+        import json as _json
+        from algovision.intraday import DEFAULT_ROOT, run as run_intraday
+        res = run_intraday(Path(args.out) if args.out else DEFAULT_ROOT, args.universe, args.interval or ["1m"], args.period,
+                           args.workers, args.backfill)
+        for r in res:
+            print(_json.dumps({k: v for k, v in r.items() if k != "days_touched"}, indent=1))
+            print("days:", ", ".join(f"{d} {v['before']}->{v['after']}" for d, v in r["days_touched"].items()))
         return 0
     if args.cmd == "newsday":
         from algovision.research.cli import cmd_newsday
