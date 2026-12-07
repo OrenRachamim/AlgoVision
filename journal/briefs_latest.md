@@ -1,4 +1,4 @@
-# AlgoVision stock briefs - 2026-12-04
+# AlgoVision stock briefs - 2026-12-07
 
 One brief per name in today's report tables (58 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
 
@@ -58,6 +58,10 @@ no data
 
 no data
 
+## [XYL](https://www.tradingview.com/chart/?symbol=XYL)
+
+no data
+
 ## [PLD](https://www.tradingview.com/chart/?symbol=PLD)
 
 no data
@@ -98,6 +102,10 @@ no data
 
 no data
 
+## [PODD](https://www.tradingview.com/chart/?symbol=PODD)
+
+no data
+
 ## [JBL](https://www.tradingview.com/chart/?symbol=JBL)
 
 no data
@@ -106,11 +114,31 @@ no data
 
 no data
 
-## [STLD](https://www.tradingview.com/chart/?symbol=STLD)
+## [AXON](https://www.tradingview.com/chart/?symbol=AXON)
 
 no data
 
 ## [F](https://www.tradingview.com/chart/?symbol=F)
+
+no data
+
+## [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)
+
+no data
+
+## [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL)
+
+no data
+
+## [ECHO](https://www.tradingview.com/chart/?symbol=ECHO)
+
+no data
+
+## [GNRC](https://www.tradingview.com/chart/?symbol=GNRC)
+
+no data
+
+## [VST](https://www.tradingview.com/chart/?symbol=VST)
 
 no data
 
@@ -127,10 +155,6 @@ no data
 no data
 
 ## [CARR](https://www.tradingview.com/chart/?symbol=CARR)
-
-no data
-
-## [AXON](https://www.tradingview.com/chart/?symbol=AXON)
 
 no data
 
@@ -158,15 +182,7 @@ no data
 
 no data
 
-## [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)
-
-no data
-
 ## [GEV](https://www.tradingview.com/chart/?symbol=GEV)
-
-no data
-
-## [XYL](https://www.tradingview.com/chart/?symbol=XYL)
 
 no data
 
@@ -174,31 +190,11 @@ no data
 
 no data
 
-## [SLB](https://www.tradingview.com/chart/?symbol=SLB)
-
-no data
-
-## [SRE](https://www.tradingview.com/chart/?symbol=SRE)
-
-no data
-
-## [LII](https://www.tradingview.com/chart/?symbol=LII)
-
-no data
-
-## [JBHT](https://www.tradingview.com/chart/?symbol=JBHT)
-
-no data
-
-## [HWM](https://www.tradingview.com/chart/?symbol=HWM)
+## [CHTR](https://www.tradingview.com/chart/?symbol=CHTR)
 
 no data
 
 ## [NOC](https://www.tradingview.com/chart/?symbol=NOC)
-
-no data
-
-## [ADBE](https://www.tradingview.com/chart/?symbol=ADBE)
 
 no data
 
@@ -210,7 +206,7 @@ no data
 
 no data
 
-## [PODD](https://www.tradingview.com/chart/?symbol=PODD)
+## [HUBB](https://www.tradingview.com/chart/?symbol=HUBB)
 
 no data
 
@@ -227,6 +223,10 @@ no data
 no data
 
 ## [ORCL](https://www.tradingview.com/chart/?symbol=ORCL)
+
+no data
+
+## [SLB](https://www.tradingview.com/chart/?symbol=SLB)
 
 no data
 
