@@ -2,16 +2,9 @@
 
 Data through 2026-12-09; 518 of 518 symbols loaded.
 
-## New signals today (6)
+## New signals today (0)
 
-| rule                      | symbol                                                 | signal_date   |   ref_price |   hold_bars | note                                                              |
-|:--------------------------|:-------------------------------------------------------|:--------------|------------:|------------:|:------------------------------------------------------------------|
-| falling_wedge_beaten_down | [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | 2026-12-09    |       59.94 |          20 | score 0.67, stop 53.09, level 59.12                               |
-| early_rally_beaten_down   | [RKLB](https://www.tradingview.com/chart/?symbol=RKLB) | 2026-12-09    |       58.06 |          20 | ma50_cross, thrust; day +1.6%, 10d +26.3%, 6m -45%, vs MA200 -24% |
-| early_rally_beaten_down   | [TPL](https://www.tradingview.com/chart/?symbol=TPL)   | 2026-12-09    |      274.65 |          20 | thrust; day +2.4%, 10d +9.5%, 6m -27%, vs MA200 -29%              |
-| early_rally_beaten_down   | [CASY](https://www.tradingview.com/chart/?symbol=CASY) | 2026-12-09    |      737.91 |          20 | higher_high; day +2.4%, 10d +7.4%, 6m -19%, vs MA200 -1%          |
-| early_rally_beaten_down   | [CDNS](https://www.tradingview.com/chart/?symbol=CDNS) | 2026-12-09    |      311.87 |          20 | rsi_turn; day +1.6%, 10d +5.1%, 6m -19%, vs MA200 -5%             |
-| early_rally_beaten_down   | [ADI](https://www.tradingview.com/chart/?symbol=ADI)   | 2026-12-09    |      345.51 |          20 | thrust; day +2.2%, 10d +10.8%, 6m -11%, vs MA200 -8%              |
+none
 
 ## Running results
 
@@ -247,9 +240,9 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 | jev_pick                  | [IRM](https://www.tradingview.com/chart/?symbol=IRM)     | 2026-12-08    | 2026-12-09   |      104.6    |              1 |          20 | +2.01%  |
 | jev_pick                  | [ASML](https://www.tradingview.com/chart/?symbol=ASML)   | 2026-12-08    | 2026-12-09   |     1297.2    |              1 |          20 | +0.93%  |
 | jev_skip                  | [LEN](https://www.tradingview.com/chart/?symbol=LEN)     | 2026-12-08    | 2026-12-09   |       77.39   |              1 |          20 | +2.36%  |
-| falling_wedge_beaten_down | [NFLX](https://www.tradingview.com/chart/?symbol=NFLX)   | 2026-12-09    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [RKLB](https://www.tradingview.com/chart/?symbol=RKLB)   | 2026-12-09    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [TPL](https://www.tradingview.com/chart/?symbol=TPL)     | 2026-12-09    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [CASY](https://www.tradingview.com/chart/?symbol=CASY)   | 2026-12-09    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [CDNS](https://www.tradingview.com/chart/?symbol=CDNS)   | 2026-12-09    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [ADI](https://www.tradingview.com/chart/?symbol=ADI)     | 2026-12-09    |              |               |            nan |          20 |         |
+| falling_wedge_beaten_down | [NFLX](https://www.tradingview.com/chart/?symbol=NFLX)   | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [RKLB](https://www.tradingview.com/chart/?symbol=RKLB)   | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [TPL](https://www.tradingview.com/chart/?symbol=TPL)     | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [CASY](https://www.tradingview.com/chart/?symbol=CASY)   | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [CDNS](https://www.tradingview.com/chart/?symbol=CDNS)   | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [ADI](https://www.tradingview.com/chart/?symbol=ADI)     | 2026-12-09    | nan          |      nan      |            nan |          20 |         |
