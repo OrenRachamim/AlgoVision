@@ -1,4 +1,4 @@
-# AlgoVision stock briefs - 2026-12-09
+# AlgoVision stock briefs - 2026-12-10
 
 One brief per name in today's report tables (53 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
 
@@ -19,6 +19,10 @@ no data
 no data
 
 ## [CAT](https://www.tradingview.com/chart/?symbol=CAT)
+
+no data
+
+## [CRH](https://www.tradingview.com/chart/?symbol=CRH)
 
 no data
 
@@ -46,6 +50,10 @@ no data
 
 no data
 
+## [AKAM](https://www.tradingview.com/chart/?symbol=AKAM)
+
+no data
+
 ## [CVS](https://www.tradingview.com/chart/?symbol=CVS)
 
 no data
@@ -55,6 +63,10 @@ no data
 no data
 
 ## [TFC](https://www.tradingview.com/chart/?symbol=TFC)
+
+no data
+
+## [XYL](https://www.tradingview.com/chart/?symbol=XYL)
 
 no data
 
@@ -79,14 +91,6 @@ no data
 no data
 
 ## [ADM](https://www.tradingview.com/chart/?symbol=ADM)
-
-no data
-
-## [MSTR](https://www.tradingview.com/chart/?symbol=MSTR)
-
-no data
-
-## [HRL](https://www.tradingview.com/chart/?symbol=HRL)
 
 no data
 
@@ -142,35 +146,15 @@ no data
 
 no data
 
-## [VST](https://www.tradingview.com/chart/?symbol=VST)
-
-no data
-
 ## [RDDT](https://www.tradingview.com/chart/?symbol=RDDT)
 
 no data
 
+## [VST](https://www.tradingview.com/chart/?symbol=VST)
+
+no data
+
 ## [IBKR](https://www.tradingview.com/chart/?symbol=IBKR)
-
-no data
-
-## [AXON](https://www.tradingview.com/chart/?symbol=AXON)
-
-no data
-
-## [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)
-
-no data
-
-## [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL)
-
-no data
-
-## [GNRC](https://www.tradingview.com/chart/?symbol=GNRC)
-
-no data
-
-## [F](https://www.tradingview.com/chart/?symbol=F)
 
 no data
 
@@ -182,10 +166,6 @@ no data
 
 no data
 
-## [ADBE](https://www.tradingview.com/chart/?symbol=ADBE)
-
-no data
-
 ## [BAC](https://www.tradingview.com/chart/?symbol=BAC)
 
 no data
@@ -194,7 +174,15 @@ no data
 
 no data
 
+## [GL](https://www.tradingview.com/chart/?symbol=GL)
+
+no data
+
 ## [HAL](https://www.tradingview.com/chart/?symbol=HAL)
+
+no data
+
+## [HUBB](https://www.tradingview.com/chart/?symbol=HUBB)
 
 no data
 
@@ -206,11 +194,23 @@ no data
 
 no data
 
+## [LYB](https://www.tradingview.com/chart/?symbol=LYB)
+
+no data
+
+## [MS](https://www.tradingview.com/chart/?symbol=MS)
+
+no data
+
 ## [ORCL](https://www.tradingview.com/chart/?symbol=ORCL)
 
 no data
 
 ## [SLB](https://www.tradingview.com/chart/?symbol=SLB)
+
+no data
+
+## [SMCI](https://www.tradingview.com/chart/?symbol=SMCI)
 
 no data
 
