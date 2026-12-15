@@ -1,6 +1,6 @@
-# AlgoVision stock briefs - 2026-12-14
+# AlgoVision stock briefs - 2026-12-15
 
-One brief per name in today's report tables (40 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
+One brief per name in today's report tables (44 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
 
 ## Summary
 
@@ -34,6 +34,10 @@ no data
 
 no data
 
+## [WY](https://www.tradingview.com/chart/?symbol=WY)
+
+no data
+
 ## [MGM](https://www.tradingview.com/chart/?symbol=MGM)
 
 no data
@@ -43,6 +47,10 @@ no data
 no data
 
 ## [INTC](https://www.tradingview.com/chart/?symbol=INTC)
+
+no data
+
+## [MELI](https://www.tradingview.com/chart/?symbol=MELI)
 
 no data
 
@@ -70,10 +78,6 @@ no data
 
 no data
 
-## [WY](https://www.tradingview.com/chart/?symbol=WY)
-
-no data
-
 ## [CTVA](https://www.tradingview.com/chart/?symbol=CTVA)
 
 no data
@@ -86,11 +90,23 @@ no data
 
 no data
 
-## [PODD](https://www.tradingview.com/chart/?symbol=PODD)
+## [IRM](https://www.tradingview.com/chart/?symbol=IRM)
 
 no data
 
 ## [NFLX](https://www.tradingview.com/chart/?symbol=NFLX)
+
+no data
+
+## [ORCL](https://www.tradingview.com/chart/?symbol=ORCL)
+
+no data
+
+## [RKLB](https://www.tradingview.com/chart/?symbol=RKLB)
+
+no data
+
+## [DDOG](https://www.tradingview.com/chart/?symbol=DDOG)
 
 no data
 
@@ -114,6 +130,18 @@ no data
 
 no data
 
+## [AXP](https://www.tradingview.com/chart/?symbol=AXP)
+
+no data
+
+## [APO](https://www.tradingview.com/chart/?symbol=APO)
+
+no data
+
+## [AMAT](https://www.tradingview.com/chart/?symbol=AMAT)
+
+no data
+
 ## [BAC](https://www.tradingview.com/chart/?symbol=BAC)
 
 no data
@@ -134,15 +162,7 @@ no data
 
 no data
 
-## [IRM](https://www.tradingview.com/chart/?symbol=IRM)
-
-no data
-
 ## [MS](https://www.tradingview.com/chart/?symbol=MS)
-
-no data
-
-## [NVR](https://www.tradingview.com/chart/?symbol=NVR)
 
 no data
 
@@ -150,11 +170,7 @@ no data
 
 no data
 
-## [ORCL](https://www.tradingview.com/chart/?symbol=ORCL)
-
-no data
-
-## [SLB](https://www.tradingview.com/chart/?symbol=SLB)
+## [STT](https://www.tradingview.com/chart/?symbol=STT)
 
 no data
 
