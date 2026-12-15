@@ -3,7 +3,7 @@
 Configuration is by environment variables only (never stored in the repo):
 
 * Telegram, direct: ``TELEGRAM_BOT_TOKEN`` (from @BotFather) and ``TELEGRAM_CHAT_ID`` (your chat with the bot).
-* Telegram, relay: ``TELEGRAM_RELAY_URL`` and ``TELEGRAM_RELAY_SECRET`` - an HTTPS endpoint that holds the bot
+* Telegram, relay (legacy; Val Town shuts down 2027-01-10): ``TELEGRAM_RELAY_URL`` and ``TELEGRAM_RELAY_SECRET`` - an HTTPS endpoint that holds the bot
   credentials itself and accepts ``POST {"text", "secret"}`` or ``POST {"filename", "content", "caption", "secret"}``
   (the existing Val Town relay used by the other routines). Used when the direct variables are absent.
 * E-mail (SMTP): ``SMTP_HOST`` (default smtp.gmail.com), ``SMTP_PORT`` (default 587), ``SMTP_USER``,
@@ -75,9 +75,11 @@ def telegram_html(text: str) -> str:
             parts.append(f'<a href="{_html.escape(m.group(2), quote=True)}">{_html.escape(m.group(1))}</a>')
             pos = m.end()
         parts.append(_html.escape(line[pos:]))
-        joined = "".join(parts)
+        joined = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", "".join(parts))
         if line.startswith("# "):
             joined = "<b>" + joined[2:] + "</b>"
+        elif line.startswith("## "):
+            joined = "<b>" + joined[3:] + "</b>"
         out.append(joined)
     return "\n".join(out)
 
@@ -102,27 +104,29 @@ def send_telegram(text: str, token: Optional[str] = None, chat_id: Optional[str]
         if html:
             payload["parse_mode"] = "HTML"
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", json=payload, timeout=timeout)
-        r.raise_for_status()
+        if not r.ok:  # never echo the URL: it holds the token
+            raise RuntimeError(f"telegram sendMessage failed ({r.status_code}): {r.text[:200]}")
         n += 1
     return n
 
 
 def send_telegram_document(path: Path, token: Optional[str] = None, chat_id: Optional[str] = None, caption: str = "",
-                           timeout: int = 60) -> None:
+                           timeout: int = 60, filename: Optional[str] = None) -> None:
     import requests
 
     token = token or os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = chat_id or os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat_id:
         if _relay():
-            _relay_post({"filename": Path(path).name, "content": Path(path).read_text(encoding="utf-8"),
+            _relay_post({"filename": filename or Path(path).name, "content": Path(path).read_text(encoding="utf-8"),
                          "caption": caption[:1000]}, timeout=timeout)
             return
         raise RuntimeError("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID (or TELEGRAM_RELAY_URL / TELEGRAM_RELAY_SECRET) not set")
     with open(path, "rb") as fh:
         r = requests.post(f"https://api.telegram.org/bot{token}/sendDocument", data={"chat_id": chat_id, "caption": caption[:1000]},
-                          files={"document": (Path(path).name, fh)}, timeout=timeout)
-    r.raise_for_status()
+                          files={"document": (filename or Path(path).name, fh)}, timeout=timeout)
+    if not r.ok:  # never echo the URL: it holds the token
+        raise RuntimeError(f"telegram sendDocument failed ({r.status_code}): {r.text[:200]}")
 
 
 def markdown_to_html(text: str) -> str:
@@ -159,23 +163,48 @@ def send_email(subject: str, text: str, to: Optional[str] = None, html: Optional
     return to
 
 
+_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def bottom_line(md: str) -> str:
+    """The title line plus the "השורה התחתונה" (bottom line) section of a Hebrew review, up to the next "## "."""
+    lines = md.splitlines()
+    title = lines[0] if lines else ""
+    start = next((i for i, l in enumerate(lines) if l.startswith("## השורה התחתונה")), None)
+    if start is None:
+        return title
+    end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
+    return "\n".join([title, ""] + lines[start:end]).strip()
+
+
 def deliver(path: Path, subject: Optional[str] = None, telegram: bool = True, email: bool = True,
-            summary: Optional[Path] = None) -> Dict[str, str]:
+            summary: Optional[Path] = None, doc_name: Optional[str] = None, caption: Optional[str] = None,
+            use_bottom_line: bool = False) -> Dict[str, str]:
     """Send the "what is new" note as text and the report as an attached file through every configured channel.
 
     ``summary`` defaults to ``new_latest.md`` next to the report; when it does not exist, a one-line note is used.
+    ``use_bottom_line`` takes the note from the file's own "השורה התחתונה" section instead (the Hebrew review).
+    ``doc_name`` / ``caption`` may hold ``{date}``, filled with the first YYYY-MM-DD in the file's title.
     Returns {channel: status}.
     """
     path = Path(path)
     text = path.read_text(encoding="utf-8")
-    subject = subject or text.splitlines()[0].lstrip("# ").strip()
-    summary = Path(summary) if summary else path.with_name("new_latest.md")
-    note = summary.read_text(encoding="utf-8") if summary.exists() else f"{subject}. Full report attached."
+    title = text.splitlines()[0].lstrip("# ").strip() if text else path.name
+    m = _DATE.search(title)
+    date = m.group(0) if m else "latest"
+    subject = subject or title
+    if use_bottom_line:
+        note = bottom_line(text)
+    else:
+        summary = Path(summary) if summary else path.with_name("new_latest.md")
+        note = summary.read_text(encoding="utf-8") if summary.exists() else f"{subject}. Full report attached."
+    doc_name = doc_name.replace("{date}", date) if doc_name else None
+    caption = (caption or subject).replace("{date}", date)
     status: Dict[str, str] = {}
     if telegram:
         try:
             n = send_telegram(telegram_html(note), html=True)
-            send_telegram_document(path, caption=subject[:200])
+            send_telegram_document(path, caption=caption[:1000], filename=doc_name)
             status["telegram"] = f"sent ({n} message(s) + file)"
         except Exception as exc:  # noqa: BLE001
             status["telegram"] = f"skipped: {exc}"

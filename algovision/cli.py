@@ -397,6 +397,9 @@ def build_parser() -> argparse.ArgumentParser:
     no.add_argument("--file", default="journal/report_latest.md")
     no.add_argument("--subject", default=None)
     no.add_argument("--summary", default=None, help="'what is new' note sent as the message text (default: new_latest.md next to --file)")
+    no.add_argument("--doc-name", default=None, help="file name of the attached document; {date} = the date in the file's title")
+    no.add_argument("--caption", default=None, help="caption of the attached document; {date} = the date in the file's title")
+    no.add_argument("--bottom-line", action="store_true", help="send the file's own 'השורה התחתונה' section as the message (the Hebrew review)")
     no.add_argument("--no-telegram", action="store_true")
     no.add_argument("--no-email", action="store_true")
 
@@ -534,7 +537,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     if args.cmd == "notify":
         from algovision.notify import deliver
         for ch, st in deliver(Path(args.file), args.subject, telegram=not args.no_telegram, email=not args.no_email,
-                              summary=Path(args.summary) if args.summary else None).items():
+                              summary=Path(args.summary) if args.summary else None, doc_name=args.doc_name,
+                              caption=args.caption, use_bottom_line=args.bottom_line).items():
             print(f"{ch}: {st}")
         return 0
     if args.cmd == "wedge-report":
