@@ -12,15 +12,15 @@
    "rows": 2564454
   },
   "1m": {
-   "days": 10,
+   "days": 11,
    "first_day": "2026-12-01",
-   "last_day": "2026-12-14",
+   "last_day": "2026-12-15",
    "last_failures": 0,
    "last_period": "7d",
-   "last_run_utc": "2026-12-14T22:36:57Z",
-   "last_seconds": 63.3,
-   "last_symbols_ok": 515,
-   "rows": 1912575
+   "last_run_utc": "2026-12-15T22:36:29Z",
+   "last_seconds": 61.7,
+   "last_symbols_ok": 514,
+   "rows": 2105695
   },
   "5m": {
    "days": 60,
@@ -34,5 +34,5 @@
    "rows": 2396850
   }
  },
- "updated_utc": "2026-12-14T22:36:57Z"
+ "updated_utc": "2026-12-15T22:36:29Z"
 }
