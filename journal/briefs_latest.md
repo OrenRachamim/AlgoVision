@@ -1,6 +1,6 @@
-# AlgoVision stock briefs - 2026-12-15
+# AlgoVision stock briefs - 2026-12-16
 
-One brief per name in today's report tables (44 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
+One brief per name in today's report tables (45 stocks): where the stock is, why it fell (only evidence found in the data: headlines naming the company near the largest down days, rating cuts, market-wide days; otherwise "not found"), what analysts say, the last report and the estimates, the fundamentals, and a rule-based read (signs of a bottom / undecided / still falling) whose signals are listed so it can be checked, plus what worries investors (the themes of the negative headlines of the last year, each with the headlines behind it) and a sentiment read over listed signals (analysts, targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.
 
 ## Summary
 
@@ -66,15 +66,15 @@ no data
 
 no data
 
+## [GEV](https://www.tradingview.com/chart/?symbol=GEV)
+
+no data
+
 ## [PLD](https://www.tradingview.com/chart/?symbol=PLD)
 
 no data
 
 ## [BKR](https://www.tradingview.com/chart/?symbol=BKR)
-
-no data
-
-## [ELV](https://www.tradingview.com/chart/?symbol=ELV)
 
 no data
 
@@ -90,6 +90,10 @@ no data
 
 no data
 
+## [JBL](https://www.tradingview.com/chart/?symbol=JBL)
+
+no data
+
 ## [IRM](https://www.tradingview.com/chart/?symbol=IRM)
 
 no data
@@ -102,6 +106,34 @@ no data
 
 no data
 
+## [WDC](https://www.tradingview.com/chart/?symbol=WDC)
+
+no data
+
+## [KEYS](https://www.tradingview.com/chart/?symbol=KEYS)
+
+no data
+
+## [STX](https://www.tradingview.com/chart/?symbol=STX)
+
+no data
+
+## [MRVL](https://www.tradingview.com/chart/?symbol=MRVL)
+
+no data
+
+## [FLEX](https://www.tradingview.com/chart/?symbol=FLEX)
+
+no data
+
+## [LITE](https://www.tradingview.com/chart/?symbol=LITE)
+
+no data
+
+## [NRG](https://www.tradingview.com/chart/?symbol=NRG)
+
+no data
+
 ## [RKLB](https://www.tradingview.com/chart/?symbol=RKLB)
 
 no data
@@ -110,31 +142,7 @@ no data
 
 no data
 
-## [WDC](https://www.tradingview.com/chart/?symbol=WDC)
-
-no data
-
 ## [IBKR](https://www.tradingview.com/chart/?symbol=IBKR)
-
-no data
-
-## [KEYS](https://www.tradingview.com/chart/?symbol=KEYS)
-
-no data
-
-## [MU](https://www.tradingview.com/chart/?symbol=MU)
-
-no data
-
-## [HWM](https://www.tradingview.com/chart/?symbol=HWM)
-
-no data
-
-## [AXP](https://www.tradingview.com/chart/?symbol=AXP)
-
-no data
-
-## [APO](https://www.tradingview.com/chart/?symbol=APO)
 
 no data
 
@@ -150,7 +158,7 @@ no data
 
 no data
 
-## [CEG](https://www.tradingview.com/chart/?symbol=CEG)
+## [DVA](https://www.tradingview.com/chart/?symbol=DVA)
 
 no data
 
@@ -166,15 +174,11 @@ no data
 
 no data
 
-## [OXY](https://www.tradingview.com/chart/?symbol=OXY)
+## [ODFL](https://www.tradingview.com/chart/?symbol=ODFL)
 
 no data
 
 ## [STT](https://www.tradingview.com/chart/?symbol=STT)
-
-no data
-
-## [SMCI](https://www.tradingview.com/chart/?symbol=SMCI)
 
 no data
 
