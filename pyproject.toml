@@ -19,6 +19,7 @@ dependencies = [
     "tabulate>=0.9",
     "markdown>=3.4",
     "pyarrow>=14",
+    "curl_cffi>=0.7",   # browser TLS fingerprint for the Yahoo crumb (plain requests gets HTTP 429)
 ]
 
 [project.optional-dependencies]

@@ -751,6 +751,34 @@ def summary_table(rows: List[Dict]) -> str:
     return out.to_markdown(index=False) + "\n"
 
 
+def yahoo_note(data: Dict) -> Tuple[str, str]:
+    """(status, note) for one brief: ``fresh``, ``cached <date>`` or ``missing``, and the line shown under its heading when the
+    Yahoo part (analysts, price targets, estimates, last report, statistics) is not today's."""
+    if data.get("profile_ok", bool(data.get("profile"))):
+        return "fresh", ""
+    if data.get("profile_from"):
+        d = data["profile_from"]
+        return f"cached {d}", (f"*Analysts, targets, estimates, last report and statistics are from Yahoo data of {d}: Yahoo refused "
+                               "today's request. Prices, why it fell, headlines, 8-K filings and sentiment are today's.*\n")
+    return "missing", ("*Analysts, targets, estimates, last report and statistics are missing: Yahoo refused today's request and no "
+                       "recent copy was cached. Prices, why it fell, headlines, 8-K filings and sentiment are today's.*\n")
+
+
+def yahoo_summary(rows: List[Dict]) -> str:
+    """One disclosure line when some briefs lack today's Yahoo data (empty when all are fresh)."""
+    st = [r.get("yahoo", "fresh") for r in rows]
+    cached, missing = sum(s.startswith("cached") for s in st), st.count("missing")
+    if not cached and not missing:
+        return ""
+    parts = []
+    if cached:
+        parts.append(f"{cached} use the last cached copy (up to 10 days old)")
+    if missing:
+        parts.append(f"{missing} have none")
+    return (f"**Yahoo refused today's analyst / estimate request.** Of {len(rows)} briefs, {len(rows) - cached - missing} have today's "
+            f"analyst data, " + " and ".join(parts) + "; their prices, why-it-fell evidence, headlines, filings and sentiment are complete.")
+
+
 def write_briefs(out_dir: Path, today: str, symbols: Iterable[str], frames: Dict[str, pd.DataFrame], tables: Dict[str, List[str]],
                  insider_symbols: Iterable[str] = (), cache_dir: Optional[Path] = None, workers: int = 4, offline: bool = False,
                  progress=None, bench: Optional[pd.DataFrame] = None, peers: Optional[Dict[str, Dict]] = None,
@@ -778,6 +806,10 @@ def write_briefs(out_dir: Path, today: str, symbols: Iterable[str], frames: Dict
         except Exception as exc:  # one bad profile must not sink the whole file
             parts.append(f"## {tv(s)}\n\nbrief unavailable: {exc}\n")
             continue
+        row["yahoo"], note = yahoo_note(data[s])
+        if note:
+            head_line, _, rest = md.partition("\n")
+            md = f"{head_line}\n\n{note}\n{rest}"
         if decisions:
             try:
                 from algovision.decide import ask, decision_cell, decision_markdown, flatten
@@ -803,7 +835,11 @@ def write_briefs(out_dir: Path, today: str, symbols: Iterable[str], frames: Dict
             "targets, estimate revisions, short interest, the StockTwits crowd, headline tone). Data: Yahoo Finance (analysts, "
             "estimates, statistics, news), Google News headlines, StockTwits, SEC EDGAR; peer groups and the 20-day divergence from "
             "the peer group are computed from prices (market-neutral correlation clustering). Systematic screens, not investment advice.\n",
-            "## Summary\n", summary_table(rows)]
+            "## Summary\n"]
+    status = yahoo_summary(rows)
+    if status:
+        head.append(status + "\n")
+    head.append(summary_table(rows))
     text = "\n".join(head + parts)
     path = out_dir / f"briefs_{today}.md"
     path.write_text(text, encoding="utf-8")
