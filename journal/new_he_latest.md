@@ -1,23 +1,26 @@
-# AlgoVision 2026-12-18: מה חדש מאז 2026-12-17
+# AlgoVision 2026-12-21: מה חדש מאז 2026-12-18
 
-סיגנלים חדשים שנרשמו ביומן היום (3):
-- ראלי מוקדם במניה מוכה: [HUBB](https://www.tradingview.com/chart/?symbol=HUBB) 2026-12-18 @ 435.4, החזקה 20 נרות. rsi_turn; יום +1.7%, 10 ימים -1.7%, 6 חודשים -19%, מול ממוצע 200 -8%
-- ראלי מוקדם במניה מוכה: [DLR](https://www.tradingview.com/chart/?symbol=DLR) 2026-12-18 @ 172.85, החזקה 20 נרות. ma50_cross; יום +0.4%, 10 ימים +2.8%, 6 חודשים -10%, מול ממוצע 200 -4%
-- ראלי מוקדם במניה מוכה: [BKNG](https://www.tradingview.com/chart/?symbol=BKNG) 2026-12-18 @ 153.22, החזקה 20 נרות. rsi_turn; יום +3.4%, 10 ימים +2.1%, 6 חודשים -8%, מול ממוצע 200 -10%
+סיגנלים חדשים שנרשמו ביומן היום (4):
+- ראלי מוקדם במניה מוכה: [ALB](https://www.tradingview.com/chart/?symbol=ALB) 2026-12-21 @ 84.24, החזקה 20 נרות. rsi_turn; יום +3.6%, 10 ימים +0.3%, 6 חודשים -43%, מול ממוצע 200 -37%
+- ראלי מוקדם במניה מוכה: [CAT](https://www.tradingview.com/chart/?symbol=CAT) 2026-12-21 @ 581.44, החזקה 20 נרות. rsi_turn; יום +1.8%, 10 ימים +3.1%, 6 חודשים -41%, מול ממוצע 200 -26%
+- ראלי מוקדם במניה מוכה: [APTV](https://www.tradingview.com/chart/?symbol=APTV) 2026-12-21 @ 37.59, החזקה 20 נרות. rsi_turn; יום +3.7%, 10 ימים +2.2%, 6 חודשים -39%, מול ממוצע 200 -29%
+- ראלי מוקדם במניה מוכה: [FSLR](https://www.tradingview.com/chart/?symbol=FSLR) 2026-12-21 @ 153.15, החזקה 20 נרות. rsi_turn; יום +2.4%, 10 ימים +4.1%, 6 חודשים -39%, מול ממוצע 200 -25%
 
 נכנסו לטבלאות הדוח:
-- קניות אינסיידרים, מניות מוכות (התבנית שנבדקה): [PLD](https://www.tradingview.com/chart/?symbol=PLD)
-- טריז יורד, מניות מוכות: [ASML](https://www.tradingview.com/chart/?symbol=ASML), [GOOG](https://www.tradingview.com/chart/?symbol=GOOG)
-- ראלי מוקדם, מניות מוכות: [HOOD](https://www.tradingview.com/chart/?symbol=HOOD), [HUBB](https://www.tradingview.com/chart/?symbol=HUBB), [ROK](https://www.tradingview.com/chart/?symbol=ROK), [F](https://www.tradingview.com/chart/?symbol=F), [DLR](https://www.tradingview.com/chart/?symbol=DLR), [ALNY](https://www.tradingview.com/chart/?symbol=ALNY), [NFLX](https://www.tradingview.com/chart/?symbol=NFLX), [BKNG](https://www.tradingview.com/chart/?symbol=BKNG)
-- רשימת מעקב, טריזים בהתהוות (לא איתות): [AXP](https://www.tradingview.com/chart/?symbol=AXP), [STT](https://www.tradingview.com/chart/?symbol=STT), [COF](https://www.tradingview.com/chart/?symbol=COF), [DOW](https://www.tradingview.com/chart/?symbol=DOW), [BAC](https://www.tradingview.com/chart/?symbol=BAC)
+- קניות אינסיידרים, מניות אחרות: [MELI](https://www.tradingview.com/chart/?symbol=MELI)
+- טריז יורד, מניות מוכות: [BAC](https://www.tradingview.com/chart/?symbol=BAC)
+- ראלי מוקדם, מניות מוכות: [ALB](https://www.tradingview.com/chart/?symbol=ALB), [APTV](https://www.tradingview.com/chart/?symbol=APTV), [FSLR](https://www.tradingview.com/chart/?symbol=FSLR), [CIEN](https://www.tradingview.com/chart/?symbol=CIEN), [FIX](https://www.tradingview.com/chart/?symbol=FIX), [ETN](https://www.tradingview.com/chart/?symbol=ETN), [CAT](https://www.tradingview.com/chart/?symbol=CAT), [LII](https://www.tradingview.com/chart/?symbol=LII), [TPL](https://www.tradingview.com/chart/?symbol=TPL), [BKR](https://www.tradingview.com/chart/?symbol=BKR), [GOOG](https://www.tradingview.com/chart/?symbol=GOOG), [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL), [APO](https://www.tradingview.com/chart/?symbol=APO)
+- חציית ממוצע 200 אחרי רצף ארוך מתחתיו: [HII](https://www.tradingview.com/chart/?symbol=HII)
+- רשימת מעקב, טריזים בהתהוות (לא איתות): [TPR](https://www.tradingview.com/chart/?symbol=TPR), [ALB](https://www.tradingview.com/chart/?symbol=ALB), [VICI](https://www.tradingview.com/chart/?symbol=VICI)
 
 יצאו מטבלאות הדוח:
-- קניות אינסיידרים, מניות אחרות: PLD
-- טריז יורד, מניות מוכות: BAC
-- רשימת מעקב, טריזים בהתהוות (לא איתות): GOOG, ASML
+- קניות אינסיידרים, מניות מוכות (התבנית שנבדקה): MGM, INTC, MELI, BKR
+- קניות אינסיידרים, מניות אחרות: CLX, SYY
+- ראלי מוקדם, מניות מוכות: WDC, JBL, IRM, KEYS
+- רשימת מעקב, טריזים בהתהוות (לא איתות): BAC, FANG
 
-הטבלאות כעת: אינסיידרים (מוכות) 21, אינסיידרים (אחרות) 12, יום חדשות 2, טריז יורד 4, ראלי מוקדם 41, חציית ממוצע 200 0, רשימת מעקב 15. הקובץ המלא בעברית מצורף. לא ייעוץ השקעות.
-הקובץ היומי המלא בעברית (כל הטבלאות, סיפור ציר הזמן, ניתוח הטריזים, תקציר לכל מניה, החלטות Jev ויומן המעקב): https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/daily_2026-12-18.md
-הדוח באנגלית: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/report_2026-12-18.md
-התקצירים באנגלית: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/briefs_2026-12-18.md
-קובץ הטריז היורד: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/wedge_2026-12-18.md
+הטבלאות כעת: אינסיידרים (מוכות) 17, אינסיידרים (אחרות) 11, יום חדשות 2, טריז יורד 5, ראלי מוקדם 50, חציית ממוצע 200 1, רשימת מעקב 16. הקובץ המלא בעברית מצורף. לא ייעוץ השקעות.
+הקובץ היומי המלא בעברית (כל הטבלאות, סיפור ציר הזמן, ניתוח הטריזים, תקציר לכל מניה, החלטות Jev ויומן המעקב): https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/daily_2026-12-21.md
+הדוח באנגלית: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/report_2026-12-21.md
+התקצירים באנגלית: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/briefs_2026-12-21.md
+קובץ הטריז היורד: https://github.com/OrenRachamim/AlgoVision/blob/claude/stock-pattern-detection-b94x35/journal/wedge_2026-12-21.md
