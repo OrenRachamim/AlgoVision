@@ -1908,60 +1908,58 @@ date,symbol,action,p_buy,p_watch,p_skip,action_confidence,cause_type,cause_confi
 2026-12-23,TAP,skip,0.02,0.3,0.68,0.52,structural,0.96,0.03,0.43,contradicts,1.0,1.79,0.79,typesafe/jev-1.13-20260917,6200,0.0002604,falling wedge (forming),still falling,-2.0
 2026-12-23,ODFL,buy,0.52,0.43,0.05,0.28,transitory,0.46,0.03,0.4,neutral,0.46,0.95,0.82,typesafe/jev-1.13-20260917,6476,0.000271992,falling wedge (forming),signs of a bottom,3.5
 2026-12-23,TPR,buy,0.78,0.2,0.02,0.67,transitory,0.77,0.03,0.66,supports,0.72,0.8,0.76,typesafe/jev-1.13-20260917,6555,0.00027531,falling wedge (forming),signs of a bottom,5.0
-2026-12-29,BG,buy,0.82,0.15,0.03,0.73,transitory,0.56,0.03,0.35,supports,0.35,0.89,0.85,typesafe/jev-1.13-20260917,6014,0.000252588,insider buys (beaten-down),signs of a bottom,4.0
-2026-12-29,ETN,buy,0.87,0.1,0.03,0.8,transitory,0.49,0.04,0.42,supports,0.85,0.48,0.52,typesafe/jev-1.13-20260917,6541,0.000274722,insider buys (beaten-down),signs of a bottom,4.5
-2026-12-29,COHR,buy,0.86,0.11,0.03,0.79,sector_wide,0.46,0.03,0.65,supports,0.38,0.33,0.68,typesafe/jev-1.13-20260917,7227,0.000303534,insider buys (beaten-down),signs of a bottom,5.5
-2026-12-29,HOOD,watch,0.28,0.66,0.06,0.49,transitory,0.34,0.03,0.52,contradicts,0.66,1.14,0.82,typesafe/jev-1.13-20260917,7234,0.000303828,insider buys (beaten-down),undecided,1.0
-2026-12-29,CRH,buy,0.45,0.45,0.1,0.18,transitory,0.69,0.03,0.25,neutral,0.34,1.0,0.88,typesafe/jev-1.13-20260917,6500,0.000273,insider buys (beaten-down),signs of a bottom,4.5
-2026-12-29,MELI,watch,0.09,0.82,0.09,0.73,transitory,0.46,0.03,0.32,contradicts,0.56,1.1,0.86,typesafe/jev-1.13-20260917,7320,0.00030744,insider buys (beaten-down),undecided,2.0
-2026-12-29,MCHP,buy,0.82,0.15,0.03,0.73,transitory,0.74,0.07,0.49,neutral,0.25,1.64,0.63,typesafe/jev-1.13-20260917,7149,0.000300258,"insider buys (beaten-down), early rally",signs of a bottom,5.5
-2026-12-29,GEV,buy,0.83,0.14,0.03,0.74,sector_wide,0.55,0.05,0.83,supports,0.22,0.8,0.76,typesafe/jev-1.13-20260917,6976,0.000292992,"insider buys (beaten-down), early rally",signs of a bottom,6.0
-2026-12-29,NTRS,watch,0.25,0.62,0.13,0.43,transitory,0.22,0.05,0.47,supports,0.8,0.31,0.68,typesafe/jev-1.13-20260917,5847,0.000245574,insider buys (beaten-down),undecided,2.0
-2026-12-29,BA,watch,0.02,0.83,0.15,0.74,structural,0.8,0.03,0.78,contradicts,0.92,1.91,0.91,typesafe/jev-1.13-20260917,7324,0.000307608,"insider buys (beaten-down), falling wedge (forming)",undecided,0.0
-2026-12-29,CTVA,watch,0.02,0.81,0.17,0.72,corporate_action,0.37,0.27,0.51,contradicts,0.4,1.9,0.9,typesafe/jev-1.13-20260917,6526,0.000274092,insider buys (beaten-down),undecided,2.5
-2026-12-29,WY,buy,0.61,0.35,0.04,0.42,transitory,0.5,0.04,0.19,neutral,0.37,1.09,0.87,typesafe/jev-1.13-20260917,5915,0.00024843,"insider buys (beaten-down), falling wedge (forming)",signs of a bottom,4.0
-2026-12-29,COF,buy,0.85,0.14,0.01,0.77,sector_wide,0.4,0.05,0.83,supports,0.85,0.88,0.83,typesafe/jev-1.13-20260917,6536,0.000274512,falling wedge,signs of a bottom,3.0
-2026-12-29,ARE,watch,0.05,0.69,0.26,0.53,structural,0.85,0.04,0.14,contradicts,0.46,1.74,0.72,typesafe/jev-1.13-20260917,5580,0.00023436,early rally,undecided,-1.0
-2026-12-29,TPL,buy,0.7,0.24,0.06,0.55,transitory,0.68,0.05,0.49,supports,0.83,0.48,0.53,typesafe/jev-1.13-20260917,6087,0.000255654,early rally,signs of a bottom,3.0
-2026-12-29,HUBB,buy,0.68,0.29,0.03,0.52,transitory,0.69,0.03,0.53,neutral,0.53,0.49,0.52,typesafe/jev-1.13-20260917,6189,0.000259938,"early rally, falling wedge (forming)",signs of a bottom,4.0
-2026-12-29,FLEX,buy,0.76,0.14,0.1,0.64,corporate_action,0.55,0.26,0.64,supports,0.26,0.4,0.6,typesafe/jev-1.13-20260917,7167,0.000301014,early rally,signs of a bottom,5.0
-2026-12-29,ARM,buy,0.68,0.25,0.07,0.52,sector_wide,0.61,0.04,0.74,neutral,0.42,0.94,0.75,typesafe/jev-1.13-20260917,6311,0.000265062,early rally,signs of a bottom,4.5
-2026-12-29,FIS,watch,0.03,0.69,0.28,0.53,structural,0.49,0.04,0.15,contradicts,0.25,1.94,0.95,typesafe/jev-1.13-20260917,5541,0.000232722,early rally,undecided,-1.0
-2026-12-29,NVDA,watch,0.12,0.7,0.18,0.55,transitory,0.26,0.03,0.14,neutral,0.33,1.95,0.82,typesafe/jev-1.13-20260917,6091,0.000255822,early rally,undecided,-1.0
-2026-12-29,JBHT,watch,0.05,0.86,0.09,0.79,transitory,0.94,0.03,0.13,neutral,0.68,1.31,0.67,typesafe/jev-1.13-20260917,5036,0.000211512,"early rally, falling wedge (forming)",undecided,1.0
-2026-12-29,UNH,watch,0.09,0.83,0.08,0.74,transitory,0.77,0.04,0.16,neutral,0.8,1.56,0.56,typesafe/jev-1.13-20260917,5579,0.000234318,early rally,undecided,0.0
-2026-12-29,LULU,watch,0.08,0.5,0.42,0.25,structural,0.96,0.04,0.15,contradicts,0.67,2.0,0.97,typesafe/jev-1.13-20260917,5698,0.000239316,early rally,still falling,-2.0
-2026-12-29,FRT,watch,0.05,0.76,0.19,0.64,unknown,0.8,0.06,0.15,neutral,0.74,0.36,0.65,typesafe/jev-1.13-20260917,4109,0.000172578,early rally,undecided,2.0
-2026-12-29,CAT,watch,0.1,0.82,0.08,0.73,transitory,0.57,0.03,0.8,contradicts,0.79,1.35,0.61,typesafe/jev-1.13-20260917,6941,0.000291522,early rally,undecided,2.0
-2026-12-29,CRWV,buy,0.7,0.24,0.06,0.55,structural,0.96,0.03,0.42,contradicts,0.62,1.81,0.74,typesafe/jev-1.13-20260917,7276,0.000305592,early rally,signs of a bottom,3.5
-2026-12-29,APTV,watch,0.07,0.73,0.2,0.6,structural,0.77,0.11,0.56,contradicts,0.79,1.92,0.92,typesafe/jev-1.13-20260917,6285,0.00026397,early rally,undecided,2.0
-2026-12-29,ORCL,buy,0.68,0.26,0.06,0.52,structural,0.5,0.03,0.42,neutral,0.28,1.47,0.46,typesafe/jev-1.13-20260917,7482,0.000314244,early rally,signs of a bottom,4.5
-2026-12-29,BAC,watch,0.04,0.78,0.18,0.67,transitory,0.85,0.03,0.85,contradicts,0.92,1.79,0.79,typesafe/jev-1.13-20260917,5872,0.000246624,early rally,undecided,1.0
-2026-12-29,JBL,buy,0.59,0.16,0.25,0.38,transitory,0.56,0.04,0.34,supports,0.96,0.34,0.66,typesafe/jev-1.13-20260917,6198,0.000260316,early rally,signs of a bottom,7.0
-2026-12-29,XYL,watch,0.05,0.81,0.14,0.72,transitory,0.62,0.03,0.47,contradicts,0.89,1.73,0.73,typesafe/jev-1.13-20260917,6596,0.000277032,early rally,undecided,0.0
-2026-12-29,ROK,buy,0.7,0.27,0.03,0.55,transitory,0.96,0.03,0.54,supports,0.25,1.01,0.89,typesafe/jev-1.13-20260917,6628,0.000278376,early rally,signs of a bottom,4.5
-2026-12-29,EME,buy,0.72,0.22,0.06,0.58,transitory,0.61,0.04,0.28,supports,0.34,0.25,0.75,typesafe/jev-1.13-20260917,6238,0.000261996,early rally,signs of a bottom,5.5
-2026-12-29,GOOGL,watch,0.21,0.63,0.16,0.44,transitory,0.55,0.03,0.5,contradicts,0.73,1.49,0.49,typesafe/jev-1.13-20260917,6696,0.000281232,early rally,still falling,-2.5
-2026-12-29,PCG,buy,0.78,0.15,0.07,0.67,transitory,0.81,0.04,0.32,supports,0.7,1.34,0.58,typesafe/jev-1.13-20260917,5320,0.00022344,early rally,signs of a bottom,3.0
-2026-12-29,QCOM,watch,0.05,0.54,0.41,0.31,transitory,0.39,0.03,0.6,contradicts,0.97,1.59,0.59,typesafe/jev-1.13-20260917,6874,0.000288708,early rally,still falling,-3.0
-2026-12-29,SNA,watch,0.08,0.77,0.15,0.66,transitory,0.77,0.04,0.13,neutral,0.56,1.06,0.92,typesafe/jev-1.13-20260917,4427,0.000185934,early rally,undecided,-1.0
-2026-12-29,NI,watch,0.08,0.59,0.33,0.38,transitory,0.52,0.06,0.11,neutral,0.56,0.6,0.48,typesafe/jev-1.13-20260917,4584,0.000192528,early rally,undecided,0.0
-2026-12-29,SMCI,buy,0.71,0.26,0.03,0.56,transitory,0.7,0.03,0.41,supports,0.92,1.84,0.77,typesafe/jev-1.13-20260917,7673,0.000322266,early rally,signs of a bottom,3.5
-2026-12-29,AXP,watch,0.29,0.69,0.02,0.53,transitory,0.8,0.03,0.5,neutral,0.7,0.92,0.88,typesafe/jev-1.13-20260917,6222,0.000261324,"early rally, falling wedge (forming)",undecided,1.5
-2026-12-29,PODD,watch,0.06,0.74,0.2,0.61,transitory,0.5,0.04,0.12,contradicts,0.24,1.91,0.91,typesafe/jev-1.13-20260917,5353,0.000224826,early rally,undecided,2.0
-2026-12-29,WDC,buy,0.51,0.42,0.07,0.26,sector_wide,0.75,0.07,0.2,neutral,0.8,1.08,0.65,typesafe/jev-1.13-20260917,6020,0.00025284,early rally,undecided,2.0
-2026-12-29,ON,buy,0.61,0.35,0.04,0.42,sector_wide,0.19,0.04,0.56,neutral,0.18,1.55,0.56,typesafe/jev-1.13-20260917,7261,0.000304962,early rally,signs of a bottom,4.5
-2026-12-29,FIX,buy,0.77,0.2,0.03,0.66,transitory,0.66,0.13,0.45,supports,0.37,0.73,0.61,typesafe/jev-1.13-20260917,6821,0.000286482,early rally,signs of a bottom,6.5
-2026-12-29,ADI,buy,0.78,0.16,0.06,0.67,transitory,0.98,0.03,0.44,supports,0.97,0.9,0.85,typesafe/jev-1.13-20260917,6675,0.00028035,early rally,signs of a bottom,5.5
-2026-12-29,HAL,buy,0.81,0.15,0.04,0.72,transitory,0.89,0.04,0.86,supports,0.86,1.06,0.83,typesafe/jev-1.13-20260917,6253,0.000262626,early rally,signs of a bottom,4.5
-2026-12-29,DLR,buy,0.56,0.21,0.23,0.34,transitory,0.68,0.06,0.45,supports,0.96,0.73,0.71,typesafe/jev-1.13-20260917,6365,0.00026733,early rally,signs of a bottom,5.0
-2026-12-29,ZTS,watch,0.1,0.8,0.1,0.7,structural,0.71,0.03,0.14,neutral,0.2,1.89,0.89,typesafe/jev-1.13-20260917,5249,0.000220458,ma200 cross,undecided,2.0
-2026-12-29,AMAT,watch,0.24,0.7,0.06,0.55,sector_wide,0.71,0.03,0.45,neutral,0.7,0.62,0.59,typesafe/jev-1.13-20260917,7039,0.000295638,falling wedge (forming),undecided,2.5
-2026-12-29,ADM,watch,0.12,0.74,0.14,0.61,transitory,0.54,0.04,0.35,neutral,0.53,0.45,0.55,typesafe/jev-1.13-20260917,5877,0.000246834,falling wedge (forming),undecided,2.5
-2026-12-29,CARR,watch,0.05,0.8,0.15,0.7,transitory,0.36,0.04,0.62,contradicts,0.85,1.13,0.75,typesafe/jev-1.13-20260917,6676,0.000280392,falling wedge (forming),undecided,0.5
-2026-12-29,COO,watch,0.02,0.83,0.15,0.74,transitory,0.49,0.03,0.27,contradicts,0.43,1.34,0.64,typesafe/jev-1.13-20260917,6365,0.00026733,falling wedge (forming),undecided,0.5
-2026-12-29,EBAY,watch,0.17,0.68,0.15,0.52,transitory,0.46,0.05,0.12,neutral,0.64,1.15,0.8,typesafe/jev-1.13-20260917,5411,0.000227262,falling wedge (forming),undecided,-0.5
-2026-12-29,FICO,watch,0.06,0.71,0.23,0.56,structural,1.0,0.04,0.11,neutral,0.11,1.98,0.93,typesafe/jev-1.13-20260917,6040,0.00025368,falling wedge (forming),undecided,-1.0
-2026-12-29,NKE,watch,0.02,0.77,0.21,0.66,structural,1.0,0.03,0.2,contradicts,0.73,2.0,0.98,typesafe/jev-1.13-20260917,6084,0.000255528,falling wedge (forming),undecided,-1.0
-2026-12-29,ODFL,buy,0.56,0.4,0.04,0.34,transitory,0.4,0.03,0.42,neutral,0.4,0.87,0.78,typesafe/jev-1.13-20260917,6329,0.000265818,falling wedge (forming),signs of a bottom,3.5
-2026-12-29,SW,watch,0.05,0.82,0.13,0.73,transitory,0.2,0.06,0.11,neutral,0.91,1.16,0.76,typesafe/jev-1.13-20260917,5377,0.000225834,falling wedge (forming),undecided,-1.0
+2026-12-29,BG,buy,0.65,0.32,0.03,0.48,transitory,0.54,0.03,0.41,supports,0.4,0.94,0.88,typesafe/jev-1.13-20260917,5835,0.00024507,"insider buys (beaten-down), falling wedge (forming)",signs of a bottom,4.0
+2026-12-29,ETN,buy,0.86,0.11,0.03,0.79,transitory,0.47,0.04,0.36,supports,0.94,0.54,0.51,typesafe/jev-1.13-20260917,6732,0.000282744,insider buys (beaten-down),signs of a bottom,4.5
+2026-12-29,COHR,buy,0.88,0.09,0.03,0.82,sector_wide,0.5,0.03,0.65,supports,0.43,0.49,0.5,typesafe/jev-1.13-20260917,7239,0.000304038,insider buys (beaten-down),signs of a bottom,5.5
+2026-12-29,HOOD,watch,0.18,0.76,0.06,0.64,transitory,0.34,0.03,0.41,contradicts,0.73,1.18,0.78,typesafe/jev-1.13-20260917,7098,0.000298116,insider buys (beaten-down),undecided,1.0
+2026-12-29,CRH,watch,0.4,0.46,0.14,0.19,transitory,0.73,0.04,0.33,contradicts,0.34,1.02,0.88,typesafe/jev-1.13-20260917,6461,0.000271362,insider buys (beaten-down),signs of a bottom,4.5
+2026-12-29,MELI,watch,0.09,0.8,0.11,0.7,structural,0.59,0.03,0.25,contradicts,0.52,1.18,0.8,typesafe/jev-1.13-20260917,7264,0.000305088,insider buys (beaten-down),undecided,2.0
+2026-12-29,MCHP,buy,0.71,0.25,0.04,0.56,transitory,0.65,0.08,0.46,contradicts,0.38,1.69,0.69,typesafe/jev-1.13-20260917,7107,0.000298494,"insider buys (beaten-down), early rally",signs of a bottom,5.5
+2026-12-29,GEV,buy,0.73,0.23,0.04,0.6,sector_wide,0.74,0.05,0.82,neutral,0.31,0.79,0.75,typesafe/jev-1.13-20260917,7058,0.000296436,"insider buys (beaten-down), early rally",signs of a bottom,6.0
+2026-12-29,NTRS,watch,0.24,0.61,0.15,0.42,transitory,0.35,0.05,0.88,supports,0.83,0.27,0.72,typesafe/jev-1.13-20260917,5861,0.000246162,insider buys (beaten-down),undecided,2.0
+2026-12-29,BA,watch,0.02,0.82,0.16,0.73,structural,0.85,0.03,0.77,contradicts,0.96,1.93,0.94,typesafe/jev-1.13-20260917,7118,0.000298956,"insider buys (beaten-down), falling wedge (forming)",undecided,0.0
+2026-12-29,CTVA,watch,0.02,0.66,0.32,0.49,corporate_action,0.32,0.36,0.35,contradicts,0.72,1.92,0.92,typesafe/jev-1.13-20260917,6588,0.000276696,insider buys (beaten-down),undecided,2.5
+2026-12-29,WY,buy,0.55,0.39,0.06,0.33,transitory,0.47,0.04,0.22,neutral,0.3,1.13,0.83,typesafe/jev-1.13-20260917,5861,0.000246162,"insider buys (beaten-down), falling wedge (forming)",signs of a bottom,4.0
+2026-12-29,ADM,watch,0.08,0.76,0.16,0.64,transitory,0.64,0.04,0.36,neutral,0.5,0.56,0.53,typesafe/jev-1.13-20260917,5723,0.000240366,falling wedge,undecided,2.5
+2026-12-29,COF,buy,0.82,0.16,0.02,0.73,transitory,0.65,0.07,0.86,supports,0.86,0.88,0.82,typesafe/jev-1.13-20260917,6435,0.00027027,falling wedge,signs of a bottom,3.0
+2026-12-29,BKR,watch,0.1,0.75,0.15,0.62,transitory,0.81,0.04,0.48,contradicts,0.26,0.86,0.78,typesafe/jev-1.13-20260917,6495,0.00027279,early rally,undecided,1.5
+2026-12-29,ARE,skip,0.03,0.37,0.6,0.4,structural,0.99,0.03,0.82,contradicts,1.0,1.94,0.93,typesafe/jev-1.13-20260917,6279,0.000263718,early rally,still falling,-3.0
+2026-12-29,TPL,buy,0.66,0.26,0.08,0.49,transitory,0.69,0.05,0.43,supports,0.85,0.49,0.51,typesafe/jev-1.13-20260917,5839,0.000245238,early rally,signs of a bottom,3.0
+2026-12-29,FLEX,buy,0.71,0.14,0.15,0.56,corporate_action,0.51,0.25,0.57,supports,0.44,0.49,0.52,typesafe/jev-1.13-20260917,7196,0.000302232,early rally,signs of a bottom,5.0
+2026-12-29,ARM,watch,0.29,0.62,0.09,0.43,sector_wide,0.6,0.05,0.76,neutral,0.6,1.1,0.72,typesafe/jev-1.13-20260917,6468,0.000271656,early rally,undecided,2.5
+2026-12-29,FIS,watch,0.02,0.64,0.34,0.46,structural,0.75,0.04,0.32,contradicts,0.98,1.87,0.85,typesafe/jev-1.13-20260917,6675,0.00028035,early rally,undecided,-1.0
+2026-12-29,NVDA,watch,0.1,0.74,0.16,0.61,transitory,0.59,0.03,0.29,contradicts,0.31,1.53,0.52,typesafe/jev-1.13-20260917,6982,0.000293244,early rally,undecided,1.5
+2026-12-29,JBHT,watch,0.34,0.6,0.06,0.4,transitory,0.95,0.03,0.96,contradicts,0.37,1.25,0.73,typesafe/jev-1.13-20260917,6097,0.000256074,early rally,signs of a bottom,3.5
+2026-12-29,UNH,buy,0.64,0.32,0.04,0.46,transitory,0.84,0.03,0.93,supports,0.8,1.56,0.56,typesafe/jev-1.13-20260917,6651,0.000279342,early rally,signs of a bottom,3.5
+2026-12-29,LULU,watch,0.03,0.75,0.22,0.62,structural,0.98,0.03,0.27,contradicts,0.64,2.0,0.97,typesafe/jev-1.13-20260917,6669,0.000280098,early rally,undecided,-1.5
+2026-12-29,HUBB,buy,0.57,0.4,0.03,0.35,transitory,0.54,0.04,0.47,neutral,0.49,0.6,0.6,typesafe/jev-1.13-20260917,6189,0.000259938,"early rally, falling wedge (forming)",signs of a bottom,4.0
+2026-12-29,FRT,watch,0.03,0.71,0.26,0.56,transitory,0.4,0.04,0.4,contradicts,0.38,0.75,0.7,typesafe/jev-1.13-20260917,5104,0.000214368,early rally,undecided,0.5
+2026-12-29,CRWV,buy,0.61,0.31,0.08,0.42,structural,0.98,0.03,0.37,contradicts,0.73,1.98,0.8,typesafe/jev-1.13-20260917,6994,0.000293748,early rally,signs of a bottom,3.5
+2026-12-29,CAT,watch,0.1,0.8,0.1,0.7,transitory,0.49,0.03,0.65,contradicts,0.88,1.39,0.57,typesafe/jev-1.13-20260917,6883,0.000289086,early rally,undecided,2.0
+2026-12-29,APTV,watch,0.04,0.76,0.2,0.64,structural,0.85,0.1,0.64,contradicts,0.79,1.95,0.95,typesafe/jev-1.13-20260917,6207,0.000260694,early rally,undecided,2.0
+2026-12-29,ORCL,watch,0.32,0.59,0.09,0.38,structural,0.76,0.03,0.24,neutral,0.31,1.49,0.49,typesafe/jev-1.13-20260917,7289,0.000306138,early rally,undecided,2.5
+2026-12-29,BAC,watch,0.04,0.75,0.21,0.62,transitory,0.82,0.03,0.81,contradicts,0.96,1.81,0.81,typesafe/jev-1.13-20260917,5819,0.000244398,early rally,undecided,1.0
+2026-12-29,JBL,buy,0.57,0.21,0.22,0.35,transitory,0.44,0.04,0.27,supports,0.97,0.36,0.64,typesafe/jev-1.13-20260917,6031,0.000253302,early rally,signs of a bottom,7.0
+2026-12-29,XYL,watch,0.03,0.81,0.16,0.72,transitory,0.65,0.03,0.41,contradicts,0.92,1.71,0.72,typesafe/jev-1.13-20260917,6692,0.000281064,early rally,undecided,0.0
+2026-12-29,ROK,buy,0.67,0.29,0.04,0.5,transitory,0.89,0.03,0.33,neutral,0.24,1.01,0.89,typesafe/jev-1.13-20260917,6575,0.00027615,early rally,signs of a bottom,4.5
+2026-12-29,EME,buy,0.77,0.19,0.04,0.66,transitory,0.5,0.04,0.23,supports,0.37,0.23,0.78,typesafe/jev-1.13-20260917,6124,0.000257208,early rally,signs of a bottom,5.5
+2026-12-29,GOOGL,watch,0.08,0.63,0.29,0.44,transitory,0.55,0.03,0.41,contradicts,0.96,1.52,0.51,typesafe/jev-1.13-20260917,6616,0.000277872,early rally,still falling,-2.5
+2026-12-29,PCG,buy,0.81,0.17,0.02,0.72,transitory,0.57,0.03,0.42,supports,0.8,1.68,0.67,typesafe/jev-1.13-20260917,6244,0.000262248,early rally,signs of a bottom,3.5
+2026-12-29,QCOM,watch,0.03,0.51,0.46,0.26,transitory,0.56,0.03,0.32,contradicts,0.97,1.58,0.59,typesafe/jev-1.13-20260917,6915,0.00029043,early rally,still falling,-3.0
+2026-12-29,SNA,watch,0.08,0.78,0.14,0.67,transitory,0.87,0.04,0.36,contradicts,0.25,1.09,0.9,typesafe/jev-1.13-20260917,5442,0.000228564,early rally,undecided,-0.5
+2026-12-29,NI,watch,0.05,0.78,0.17,0.67,transitory,0.51,0.05,0.5,neutral,0.72,0.78,0.75,typesafe/jev-1.13-20260917,5017,0.000210714,early rally,undecided,1.5
+2026-12-29,SMCI,watch,0.35,0.59,0.06,0.38,transitory,0.44,0.03,0.55,supports,0.33,1.92,0.83,typesafe/jev-1.13-20260917,7674,0.000322308,early rally,undecided,2.5
+2026-12-29,AXP,watch,0.38,0.56,0.06,0.34,transitory,0.73,0.03,0.65,neutral,0.58,0.93,0.89,typesafe/jev-1.13-20260917,6229,0.000261618,early rally,undecided,0.5
+2026-12-29,PODD,buy,0.54,0.41,0.05,0.31,transitory,0.39,0.02,0.38,supports,0.67,1.92,0.93,typesafe/jev-1.13-20260917,7177,0.000301434,early rally,signs of a bottom,5.5
+2026-12-29,ZTS,watch,0.06,0.84,0.1,0.76,structural,0.85,0.03,0.32,neutral,0.4,1.82,0.82,typesafe/jev-1.13-20260917,6652,0.000279384,ma200 cross,undecided,2.0
+2026-12-29,AMAT,watch,0.25,0.66,0.09,0.49,sector_wide,0.82,0.03,0.45,neutral,0.64,0.65,0.59,typesafe/jev-1.13-20260917,6984,0.000293328,falling wedge (forming),undecided,2.5
+2026-12-29,CARR,watch,0.04,0.77,0.19,0.66,structural,0.39,0.04,0.59,contradicts,0.85,1.18,0.72,typesafe/jev-1.13-20260917,6600,0.0002772,falling wedge (forming),undecided,0.5
+2026-12-29,COO,watch,0.03,0.79,0.18,0.68,transitory,0.37,0.04,0.28,contradicts,0.52,1.36,0.62,typesafe/jev-1.13-20260917,6261,0.000262962,falling wedge (forming),undecided,0.5
+2026-12-29,CVS,watch,0.18,0.75,0.07,0.62,transitory,0.6,0.08,0.31,neutral,0.5,0.98,0.82,typesafe/jev-1.13-20260917,6096,0.000256032,falling wedge (forming),undecided,2.5
+2026-12-29,DECK,watch,0.06,0.83,0.11,0.74,transitory,0.5,0.05,0.61,neutral,0.5,1.37,0.61,typesafe/jev-1.13-20260917,6667,0.000280014,falling wedge (forming),undecided,0.5
+2026-12-29,EBAY,buy,0.7,0.25,0.05,0.55,transitory,0.79,0.06,0.33,supports,0.76,0.99,0.87,typesafe/jev-1.13-20260917,6263,0.000263046,falling wedge (forming),signs of a bottom,5.5
+2026-12-29,FICO,watch,0.04,0.69,0.27,0.53,structural,0.99,0.03,0.67,contradicts,0.97,1.95,0.92,typesafe/jev-1.13-20260917,7383,0.000310086,falling wedge (forming),undecided,0.5
+2026-12-29,NKE,skip,0.02,0.43,0.55,0.33,structural,0.99,0.03,0.28,contradicts,1.0,2.0,0.99,typesafe/jev-1.13-20260917,6977,0.000293034,falling wedge (forming),still falling,-4.5
+2026-12-29,ODFL,watch,0.42,0.52,0.06,0.28,transitory,0.45,0.03,0.4,neutral,0.44,0.93,0.81,typesafe/jev-1.13-20260917,6351,0.000266742,falling wedge (forming),signs of a bottom,3.5
+2026-12-29,SW,watch,0.05,0.82,0.13,0.73,transitory,0.45,0.07,0.35,contradicts,0.66,1.64,0.65,typesafe/jev-1.13-20260917,6393,0.000268506,falling wedge (forming),undecided,-1.0
+2026-12-29,WYNN,buy,0.58,0.36,0.06,0.37,structural,0.37,0.03,0.35,contradicts,0.76,1.62,0.63,typesafe/jev-1.13-20260917,6844,0.000287448,falling wedge (forming),signs of a bottom,4.0
