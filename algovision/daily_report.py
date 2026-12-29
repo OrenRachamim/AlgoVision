@@ -351,6 +351,10 @@ def build_report(out_dir: Path, universe: str = "all", cache_dir: Optional[Path]
                       "(headlines naming the company, rating cuts, market-wide days) or says \"not found\"; nothing is inferred. *Vs peers 20d* is "
                       "the stock's 20-day return relative to its peer group (the stocks most correlated with it after removing the market, "
                       "from prices) and its z-score against the last year; below -2 means an unusual drop versus peers.\n")
+            from algovision.briefs import yahoo_summary
+            ynote = yahoo_summary(brows)
+            if ynote:
+                md.append(ynote + "\n")
             md.append(flags_legend("en") + "\n")
             rnote = read_note(look.get("forward"))
             if rnote:

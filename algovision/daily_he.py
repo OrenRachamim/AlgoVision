@@ -412,6 +412,21 @@ def brief_summary_he(ctx: Dict, why: Dict, sent: Optional[Dict], an: Dict, ea: D
     return md
 
 
+def yahoo_note_he(rows: List[Dict]) -> List[str]:
+    """The Hebrew disclosure line when some briefs lack today's Yahoo data (analysts, targets, estimates); [] when all are fresh."""
+    st = [r.get("yahoo", "fresh") for r in rows]
+    cached, missing = sum(s.startswith("cached") for s in st), st.count("missing")
+    if not cached and not missing:
+        return []
+    parts = []
+    if cached:
+        parts.append(f"ב-{cached} מהם מהעותק השמור האחרון (עד 10 ימים)")
+    if missing:
+        parts.append(f"ב-{missing} חסרים")
+    return [f"**Yahoo סירב היום לבקשת נתוני האנליסטים והתחזיות.** מתוך {len(rows)} תקצירים, ב-{len(rows) - cached - missing} הנתונים של היום, "
+            + " ו".join(parts) + ". המחירים, הסיבה לירידה, הכותרות, הדיווחים ל-SEC והסנטימנט מלאים בכולם.", ""]
+
+
 def stock_section_he(symbol: str, row: Dict, df: pd.DataFrame, wedge, peers: Optional[Dict], decision: Optional[Dict], sectors: Dict[str, str],
                      spy_below: Optional[bool]) -> List[str]:
     d = row["_data"]
@@ -422,6 +437,11 @@ def stock_section_he(symbol: str, row: Dict, df: pd.DataFrame, wedge, peers: Opt
            f"[גרף ב-TradingView]({tradingview_url(symbol)}) · [חזרה לטבלה](#summary)", "",
            f"*בטבלאות היום: {_tables_he(d['tables'])}. {_he_sector(fu.get('sector') or sectors.get(symbol))}"
            + (f" / {fu['industry']}" if fu.get("industry") else "") + ".*" + (f" *{fu['summary'].rstrip('.')}.*" if fu.get("summary") else ""), ""]
+    ys = row.get("yahoo", "fresh")
+    if ys.startswith("cached"):
+        sec += [f"*אנליסטים, יעדים, תחזיות, הדוח האחרון והנתונים הסטטיסטיים מנתוני Yahoo מ-{ys.split()[-1]}: Yahoo סירב לבקשה של היום.*", ""]
+    elif ys == "missing":
+        sec += ["*אנליסטים, יעדים, תחזיות, הדוח האחרון והנתונים הסטטיסטיים חסרים: Yahoo סירב לבקשה של היום ואין עותק שמור עדכני.*", ""]
     macd_txt = macd_cell(row.get("_macd"), "he")
     if macd_txt:
         sec += [f"*MACD נגיעה צפויה (הקשר בלבד, תנועת קווי האינדיקטור ולא כיוון המחיר): {macd_txt}.*", ""]
@@ -546,6 +566,7 @@ def build_daily_he(out_dir: Path, today: str, last_bar: str, n_frames: int, n_sy
     md += ["*ימים ברשימה*: בכמה מהדוחות (מתוך 30 האחרונים) השם ישב בטבלה הזאת, כולל היום. בחמשת השבועות הראשונים השמות שהופיעו 4-7 ימים היו הגרועים; "
            "רישום טרי היה טוב מרישום ישן.", "", macd_note("he"), ""]
     md += ["<a id=\"summary\" name=\"summary\"></a>", "## 3. רשימת הבדיקות, תקציר לכל מניה והחלטות המודל", ""]
+    md += yahoo_note_he(rows)
     md += checklist_markdown(rows, "he", regime.get("warning"), anchor=_anchor)
     md += summary_table_he(rows, title=False, note=read_note(fwd, "he"))
     anchors = {s: _anchor(s) for s in by_sym}
