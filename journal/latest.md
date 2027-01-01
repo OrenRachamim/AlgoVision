@@ -1,15 +1,10 @@
-# Forward-test journal - 2026-12-31
+# Forward-test journal - 2027-01-01
 
 Data through 2026-12-31; 518 of 518 symbols loaded.
 
-## New signals today (4)
+## New signals today (0)
 
-| rule                    | symbol                                                 | signal_date   |   ref_price |   hold_bars | note                                                       |
-|:------------------------|:-------------------------------------------------------|:--------------|------------:|------------:|:-----------------------------------------------------------|
-| early_rally_beaten_down | [ALNY](https://www.tradingview.com/chart/?symbol=ALNY) | 2026-12-31    |      170.58 |          20 | golden_20_50; day -1.3%, 10d +0.3%, 6m -45%, vs MA200 -32% |
-| early_rally_beaten_down | [COIN](https://www.tradingview.com/chart/?symbol=COIN) | 2026-12-31    |       94.46 |          20 | thrust; day +1.2%, 10d +9.1%, 6m -43%, vs MA200 -42%       |
-| early_rally_beaten_down | [MSTR](https://www.tradingview.com/chart/?symbol=MSTR) | 2026-12-31    |       64.1  |          20 | thrust; day +2.7%, 10d +19.5%, 6m -36%, vs MA200 -48%      |
-| early_rally_beaten_down | [CHRW](https://www.tradingview.com/chart/?symbol=CHRW) | 2026-12-31    |      150.23 |          20 | higher_high; day +3.3%, 10d +8.7%, 6m -20%, vs MA200 -6%   |
+none
 
 ## Running results
 
@@ -17,19 +12,19 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 
 | rule                      | research expected                                |   logged |   closed | mean   | hit   | vs SPY   | vs beaten basket   |
 |:--------------------------|:-------------------------------------------------|---------:|---------:|:-------|:------|:---------|:-------------------|
-| early_rally_beaten_down   | +2-3% net at 20 bars, hit ~58-61%, ~0 vs SPY     |      223 |      173 | +2.84% | 59%   | +4.96%   | +0.40%             |
+| early_rally_beaten_down   | +2-3% net at 20 bars, hit ~58-61%, ~0 vs SPY     |      223 |      173 | +2.85% | 59%   | +4.96%   | +0.40%             |
 | falling_wedge_beaten_down | +3% vs random at 20 bars, hit ~60%               |       51 |       44 | +2.54% | 61%   | +4.24%   | -0.43%             |
-| insider_buy_beaten_down   | +10% vs random at 60 bars, +15% at 120, hit ~68% |       28 |        0 | +1.25% | 54%   | +3.26%   | +0.98%             |
-| jev_pick                  | untested (forward test only)                     |      138 |       82 | +0.45% | 44%   | +1.90%   | -0.54%             |
-| jev_skip                  | untested; a fall is the success case             |       21 |       16 | -0.81% | 48%   | +2.29%   | -0.65%             |
-| newsday                   | +6-7% vs random at 60 bars, hit ~62%             |       58 |       13 | -1.69% | 45%   | +1.84%   | -3.55%             |
+| insider_buy_beaten_down   | +10% vs random at 60 bars, +15% at 120, hit ~68% |       28 |        0 | +1.25% | 54%   | +3.26%   | +0.97%             |
+| jev_pick                  | untested (forward test only)                     |      139 |       82 | +0.46% | 44%   | +1.90%   | -0.55%             |
+| jev_skip                  | untested; a fall is the success case             |       21 |       16 | -0.72% | 48%   | +2.37%   | -0.58%             |
+| newsday                   | +6-7% vs random at 60 bars, hit ~62%             |       58 |       13 | -1.68% | 45%   | +1.85%   | -3.55%             |
 
 **early_rally_beaten_down** (expected: +2-3% net, hit ~58-61%, +3.5-4% vs random entry in the same stock, ~0 vs SPY at 20 bars (docs/research_rally.md))
 - logged: 223, closed: 173, open: 50
 - closed trades: mean +4.29%, median +4.85%, hit 68%, best +40.5%, worst -27.9%
-- open trades mark-to-market: mean -2.61%, hit 26%
+- open trades mark-to-market: mean -2.60%, hit 26%
 - SPY over the same holding periods: mean -2.12% (excess +4.96%)
-- beaten-down basket over the same holding periods: mean +2.44% (excess +0.40%; the fair benchmark for a rule that only buys beaten-down stocks)
+- beaten-down basket over the same holding periods: mean +2.45% (excess +0.40%; the fair benchmark for a rule that only buys beaten-down stocks)
 
 **falling_wedge_beaten_down** (expected: +3% vs random, hit ~60% (docs/research_falling_wedge.md))
 - logged: 51, closed: 44, open: 7
@@ -42,28 +37,28 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 - logged: 28, closed: 0, open: 28
 - open trades mark-to-market: mean +1.25%, hit 54%
 - SPY over the same holding periods: mean -2.01% (excess +3.26%)
-- beaten-down basket over the same holding periods: mean +0.27% (excess +0.98%; the fair benchmark for a rule that only buys beaten-down stocks)
+- beaten-down basket over the same holding periods: mean +0.28% (excess +0.97%; the fair benchmark for a rule that only buys beaten-down stocks)
 
 **jev_pick** (expected: untested: the Jev decision model's 'buy' (P >= 0.6) on a listed stock, logged by daily-report (algovision/decide.py))
-- logged: 138, closed: 82, open: 56
+- logged: 139, closed: 82, open: 57
 - closed trades: mean +1.63%, median +1.16%, hit 52%, best +26.9%, worst -23.7%
-- open trades mark-to-market: mean -1.26%, hit 32%
+- open trades mark-to-market: mean -1.25%, hit 32%
 - SPY over the same holding periods: mean -1.45% (excess +1.90%)
-- beaten-down basket over the same holding periods: mean +0.99% (excess -0.54%; the fair benchmark for a rule that only buys beaten-down stocks)
+- beaten-down basket over the same holding periods: mean +1.01% (excess -0.55%; the fair benchmark for a rule that only buys beaten-down stocks)
 
 **jev_skip** (expected: untested: the model's 'skip' (P(skip) >= 0.5); the call is right when the stock falls, so a NEGATIVE return is the success case)
 - logged: 21, closed: 16, open: 5
 - closed trades: mean +1.39%, median +0.52%, hit 62%, best +28.5%, worst -11.5%
-- open trades mark-to-market: mean -7.82%, hit 0%
-- SPY over the same holding periods: mean -3.10% (excess +2.29%)
-- beaten-down basket over the same holding periods: mean -0.15% (excess -0.65%; the fair benchmark for a rule that only buys beaten-down stocks)
+- open trades mark-to-market: mean -7.48%, hit 0%
+- SPY over the same holding periods: mean -3.10% (excess +2.37%)
+- beaten-down basket over the same holding periods: mean -0.15% (excess -0.58%; the fair benchmark for a rule that only buys beaten-down stocks)
 
 **newsday** (expected: +6-7% vs random, hit ~62% (docs/research_anomalies.md))
 - logged: 58, closed: 13, open: 45
 - closed trades: mean -3.83%, median -0.05%, hit 46%, best +12.5%, worst -37.0%
-- open trades mark-to-market: mean -1.07%, hit 44%
-- SPY over the same holding periods: mean -3.53% (excess +1.84%)
-- beaten-down basket over the same holding periods: mean +1.86% (excess -3.55%; the fair benchmark for a rule that only buys beaten-down stocks)
+- open trades mark-to-market: mean -1.06%, hit 44%
+- SPY over the same holding periods: mean -3.53% (excess +1.85%)
+- beaten-down basket over the same holding periods: mean +1.87% (excess -3.55%; the fair benchmark for a rule that only buys beaten-down stocks)
 
 
 ## Open positions
@@ -82,7 +77,7 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 | newsday                   | [MELI](https://www.tradingview.com/chart/?symbol=MELI)   | 2026-10-26    | 2026-10-27   |     1703.28   |             46 |          60 | -13.18% |
 | newsday                   | [XYL](https://www.tradingview.com/chart/?symbol=XYL)     | 2026-10-27    | 2026-10-28   |       90.5956 |             45 |          60 | +5.18%  |
 | newsday                   | [HUBB](https://www.tradingview.com/chart/?symbol=HUBB)   | 2026-10-27    | 2026-10-28   |      443.123  |             45 |          60 | -3.28%  |
-| newsday                   | [LII](https://www.tradingview.com/chart/?symbol=LII)     | 2026-10-28    | 2026-10-29   |      325.01   |             44 |          60 | +2.35%  |
+| newsday                   | [LII](https://www.tradingview.com/chart/?symbol=LII)     | 2026-10-28    | 2026-10-29   |      323.725  |             44 |          60 | +2.75%  |
 | newsday                   | [BSX](https://www.tradingview.com/chart/?symbol=BSX)     | 2026-10-28    | 2026-10-29   |       41.81   |             44 |          60 | +9.78%  |
 | newsday                   | [VRT](https://www.tradingview.com/chart/?symbol=VRT)     | 2026-10-28    | 2026-10-29   |      237.832  |             44 |          60 | -25.94% |
 | newsday                   | [CSGP](https://www.tradingview.com/chart/?symbol=CSGP)   | 2026-10-28    | 2026-10-29   |       27.69   |             44 |          60 | +11.63% |
@@ -224,7 +219,7 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 | jev_pick                  | [ALAB](https://www.tradingview.com/chart/?symbol=ALAB)   | 2026-12-21    | 2026-12-22   |      209.05   |              7 |          20 | -7.66%  |
 | jev_pick                  | [ON](https://www.tradingview.com/chart/?symbol=ON)       | 2026-12-21    | 2026-12-22   |       67.91   |              7 |          20 | -3.61%  |
 | jev_pick                  | [STX](https://www.tradingview.com/chart/?symbol=STX)     | 2026-12-21    | 2026-12-22   |      578.133  |              7 |          20 | +3.77%  |
-| jev_pick                  | [FLEX](https://www.tradingview.com/chart/?symbol=FLEX)   | 2026-12-21    | 2026-12-22   |       84.4    |              7 |          20 | +1.85%  |
+| jev_pick                  | [FLEX](https://www.tradingview.com/chart/?symbol=FLEX)   | 2026-12-21    | 2026-12-22   |       84.4    |              7 |          20 | +1.86%  |
 | jev_pick                  | [LITE](https://www.tradingview.com/chart/?symbol=LITE)   | 2026-12-21    | 2026-12-22   |      645.5    |              7 |          20 | -6.21%  |
 | jev_pick                  | [MRVL](https://www.tradingview.com/chart/?symbol=MRVL)   | 2026-12-21    | 2026-12-22   |      164.35   |              7 |          20 | -5.36%  |
 | jev_pick                  | [GLW](https://www.tradingview.com/chart/?symbol=GLW)     | 2026-12-21    | 2026-12-22   |      104.81   |              7 |          20 | -2.26%  |
@@ -250,14 +245,15 @@ Expectation vs realised (all logged trades, closed and open marked to market; 'v
 | jev_pick                  | [COF](https://www.tradingview.com/chart/?symbol=COF)     | 2026-12-29    | 2026-12-30   |      169.47   |              2 |          20 | -1.88%  |
 | jev_pick                  | [TPL](https://www.tradingview.com/chart/?symbol=TPL)     | 2026-12-29    | 2026-12-30   |      279.44   |              2 |          20 | -1.52%  |
 | jev_pick                  | [HUBB](https://www.tradingview.com/chart/?symbol=HUBB)   | 2026-12-29    | 2026-12-30   |      444.23   |              2 |          20 | -3.52%  |
-| jev_pick                  | [PCG](https://www.tradingview.com/chart/?symbol=PCG)     | 2026-12-29    | 2026-12-30   |       14.93   |              2 |          20 | -2.95%  |
+| jev_pick                  | [PCG](https://www.tradingview.com/chart/?symbol=PCG)     | 2026-12-29    | 2026-12-30   |       14.8534 |              2 |          20 | -2.45%  |
 | falling_wedge_beaten_down | [ADM](https://www.tradingview.com/chart/?symbol=ADM)     | 2026-12-29    | 2026-12-30   |       62.25   |              2 |          20 | +0.96%  |
 | jev_pick                  | [UNH](https://www.tradingview.com/chart/?symbol=UNH)     | 2026-12-29    | 2026-12-30   |      353.74   |              2 |          20 | -1.03%  |
 | jev_pick                  | [EBAY](https://www.tradingview.com/chart/?symbol=EBAY)   | 2026-12-29    | 2026-12-30   |       98.59   |              2 |          20 | -3.08%  |
-| jev_skip                  | [ARE](https://www.tradingview.com/chart/?symbol=ARE)     | 2026-12-29    | 2026-12-30   |       40.25   |              2 |          20 | -5.74%  |
+| jev_skip                  | [ARE](https://www.tradingview.com/chart/?symbol=ARE)     | 2026-12-29    | 2026-12-30   |       39.5237 |              2 |          20 | -4.01%  |
 | jev_skip                  | [NKE](https://www.tradingview.com/chart/?symbol=NKE)     | 2026-12-29    | 2026-12-30   |       33.35   |              2 |          20 | -2.73%  |
-| early_rally_beaten_down   | [STX](https://www.tradingview.com/chart/?symbol=STX)     | 2026-12-30    | 2026-12-31   |      602.72   |              1 |          20 | -0.46%  |
-| early_rally_beaten_down   | [ALNY](https://www.tradingview.com/chart/?symbol=ALNY)   | 2026-12-31    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [COIN](https://www.tradingview.com/chart/?symbol=COIN)   | 2026-12-31    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [MSTR](https://www.tradingview.com/chart/?symbol=MSTR)   | 2026-12-31    |              |               |            nan |          20 |         |
-| early_rally_beaten_down   | [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)   | 2026-12-31    |              |               |            nan |          20 |         |
+| early_rally_beaten_down   | [STX](https://www.tradingview.com/chart/?symbol=STX)     | 2026-12-30    | 2026-12-31   |      602      |              1 |          20 | -0.34%  |
+| early_rally_beaten_down   | [ALNY](https://www.tradingview.com/chart/?symbol=ALNY)   | 2026-12-31    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [COIN](https://www.tradingview.com/chart/?symbol=COIN)   | 2026-12-31    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [MSTR](https://www.tradingview.com/chart/?symbol=MSTR)   | 2026-12-31    | nan          |      nan      |            nan |          20 |         |
+| early_rally_beaten_down   | [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)   | 2026-12-31    | nan          |      nan      |            nan |          20 |         |
+| jev_pick                  | [CHRW](https://www.tradingview.com/chart/?symbol=CHRW)   | 2026-12-31    | nan          |      nan      |            nan |          20 |         |
